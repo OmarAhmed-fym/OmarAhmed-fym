@@ -70,7 +70,7 @@ $python3 --version$ g++ -std=c++20 main.cpp -o app && ./app
 
 I'm passionate about Computer Science, DevOps workflows, and sharing knowledge with others. Whether it's explaining a concept, writing tutorials, or collaborating — I'm always happy to help!
 
-- 💬 **Ask me about:** DevOps, Linux, Git & GitHub, Python, C++, or Computer Science!
+- 💬 **Ask me about:** DevOps, Linux, Git & GitHub, Python, C++!
 - 📝 **I'm open to:** DevOps & Software Engineering internships, entry-level roles, collaborating on projects, or chatting about tech!
 
 ---
@@ -79,8 +79,8 @@ I'm passionate about Computer Science, DevOps workflows, and sharing knowledge w
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheOnlyRealYT)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ahmed/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)]((https://github.com/OmarAhmed-fym))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ahmed-06497b358/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarahmed@gmail.com)
 
 </div>
