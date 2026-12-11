@@ -1,11 +1,11 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=200§ion=header&text=Hamza%20Osama&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Major%20%7C%20DevOps%20Engineer%20%7C%20Lifelong%20Learner&descAlignY=55&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=200§ion=header&text=Omar%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Major%20%7C%20DevOps%20Engineer%20%7C%20Lifelong%20Learner&descAlignY=55&descAlign=50" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF00¢er=true&vCenter=true&width=650&lines=Hey!+I'm+Hamza+Osama+%F0%9F%91%8B;Computer+Science+Major+%F0%9F%8E%93;DevOps+Engineer+%E2%9A%99%EF%B8%8F;Learning+Python+%26+C%2B%2B+%F0%9F%90%8D;Building+on+Linux+%F0%9F%90%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF00¢er=true&vCenter=true&width=650&lines=Hey!+I'm+Omar+Ahmed+%F0%9F%91%8B;Computer+Science+Major+%F0%9F%8E%93;DevOps+Engineer+%E2%9A%99%EF%B8%8F;Learning+Python+%26+C%2B%2B+%F0%9F%90%8D;Building+on+Linux+%F0%9F%90%A7" alt="Typing SVG" />
 </div>
 
 ---
@@ -13,9 +13,9 @@
 ## 👨‍💻 About Me
 
 ```python
-class HamzaOsama:
+class OmarAhmed:
     def __init__(self):
-        self.name       = "Omar Ahmed "
+        self.name       = "Omar Ahmed"
         self.major      = "Computer Science"
         self.role       = "DevOps Engineer"
         self.location   = "Egypt"
@@ -27,7 +27,7 @@ class HamzaOsama:
     def say_hi(self):
         print("Thanks for visiting my profile! Let's build and automate something amazing together! 🚀")
 
-me = HamzaOsama()
+me = OmarAhmed()
 me.say_hi()
 ```
 
@@ -50,8 +50,7 @@ me.say_hi()
 ## 📚 Languages & Progress
 
 ```bash
-$ python3 --version
-$ g++ -std=c++20 main.cpp -o app && ./app
+$python3 --version$ g++ -std=c++20 main.cpp -o app && ./app
 ```
 
 | Language | Progress | Status |
@@ -94,4 +93,28 @@ $ g++ -std=c++20 main.cpp -o app && ./app
 
 I'm passionate about Computer Science, DevOps workflows, and sharing knowledge with others. Whether it's explaining a concept, writing tutorials, or collaborating — I'm always happy to help!
 
-- 💬 **Ask me about:** DevOps, Linux, Git & GitHub, Python, C++, or
+- 💬 **Ask me about:** DevOps, Linux, Git & GitHub, Python, C++, or Computer Science!
+- 📝 **I'm open to:** DevOps & Software Engineering internships, entry-level roles, collaborating on projects, or chatting about tech!
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheOnlyRealYT)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ahmed/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarahmed@gmail.com)
+
+</div>
+
+---
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=120§ion=footer"/>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=TheOnlyRealYT&color=00ff00&style=flat-square&label=Profile+Views" />
+</div>
