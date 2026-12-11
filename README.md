@@ -7,8 +7,8 @@
 
 <!-- Typing Animation -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF00¢er=true&vCenter=true&width=650&height=45&lines=Hey!+I%27m+Omar+Ahmed+%F0%9F%91%8B;Computer+Science+Major+%F0%9F%8E%93;DevOps+Engineer+%F0%9F%9B%A0;Learning+Python+%26+C%2B%2B+%F0%9F%90%8D;Building+on+Linux+%F0%9F%90%A7" alt="Typing SVG" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=18F733&width=435&lines=Hi+!+I'm+Omar+Ahmed+;Cs+major+and+ICPC+participant;DevOps+Engineer+Junior" alt="Typing SVG" />
   </a>
 </div>
 
