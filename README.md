@@ -15,7 +15,7 @@
 ```python
 class HamzaOsama:
     def __init__(self):
-        self.name       = "Hamza Osama"
+        self.name       = "Omar Ahmed "
         self.major      = "Computer Science"
         self.role       = "DevOps Engineer"
         self.location   = "Egypt"
