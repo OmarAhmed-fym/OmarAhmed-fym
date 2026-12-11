@@ -52,8 +52,7 @@ me.say_hi()
 ## 📚 Languages & Progress
 
 ```bash
-$ python3 --version
-$ g++ -std=c++20 main.cpp -o app && ./app
+$python3 --version$ g++ -std=c++20 main.cpp -o app && ./app
 ```
 
 | Language | Progress | Status |
@@ -62,31 +61,6 @@ $ g++ -std=c++20 main.cpp -o app && ./app
 | ⚙️ C++ | 🚀 Actively Learning | 🟡 Learning |
 | 🎨 CSS | ██████████ 100% | ✅ Learned |
 | ⚡ JavaScript | ██████████ 100% | ✅ Learned |
-
----
-
-## 🏆 Projects
-
-| Project | Description | Tech Stack | Link |
-|---------|-------------|------------|------|
-| 🔫 Emirates Shooting Range | Responsive website for Emirates Shooting Ranges Group | Flask, Tailwind CSS | [Visit](https://emshoot.com) |
-| 🤖 Microsoft Points Macro | Automation macro for Microsoft reward points | Python, Tkinter | [GitHub](https://github.com/TheOnlyRealYT/Microsoft_Points_Macro) |
-| 🎮 Stand For Justice | Custom JoJo Stand creator game | Game Dev | [Itch.io](https://theonlyrealyt.itch.io/custom-jojo-stands) |
-| 🛒 Shoppe | Full stack Ecommerce Project | Django, React | [GitHub](https://github.com/TheOnlyRealYT/Ecommerce-Project) |
-| 💪 ZCULT | API for client tracking software for gym coach | FastAPI, MongoDB | [GitHub](https://github.com/TheOnlyRealYT/learning-fastAPI) |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheOnlyRealYT&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d&title_color=00FF00&icon_color=00FF00" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheOnlyRealYT&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d&title_color=00FF00" height="180"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheOnlyRealYT&theme=chartreuse-dark&hide_border=true&background=0d0d0d&ring=00FF00&fire=00FF00&currStreakLabel=00FF00" />
-</div>
 
 ---
 
@@ -105,4 +79,19 @@ I'm passionate about Computer Science, DevOps workflows, and sharing knowledge w
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheOnlyRealYT)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ahmed/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarahmed@gmail.com)
+
+</div>
+
+---
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=120§ion=footer"/>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=TheOnlyRealYT&color=00ff00&style=flat-square&label=Profile+Views" />
+</div>
